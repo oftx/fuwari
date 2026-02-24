@@ -8,6 +8,25 @@ category: 剪贴板
 draft: false 
 ---
 
+Kopia
+```
+kopia repository create filesystem --path="C:\Users\你的用户名\OneDrive\KopiaBackups"
+kopia policy set D:\GitRepos --keep-latest 10 --keep-hourly 0 --keep-daily 7 --keep-weekly 4 --keep-monthly 6 --keep-annual 1
+
+kopia snapshot create D:\GitRepos
+kopia snapshot create D:\GitRepos --no-progress
+kopia snapshot create --all
+kopia snapshot create --all --no-progress
+
+kopia snapshot list
+kopia snapshot list D:\GitRepos
+kopia ls [k0987654321abcdefghij]/[dir-name]
+kopia restore [k0987654321abcdefghij]/[dir-name]/[file-name] D:\TempRestore\[file-name]
+move D:\TempRestore\[file-name] D:\GitRepos\[dir-name]\[file-name]
+
+kopia mount all Z:
+```
+
 git clone proxy
 ```
 https_proxy=http://127.0.0.1:7897 git clone [REPO_URL]
