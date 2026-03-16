@@ -8,6 +8,11 @@ category: 剪贴板
 draft: false 
 ---
 
+SSH 文件打包同时传输到本机
+```
+ssh mobile@192.168.1.100 "tar -C /var/mobile/Containers/Data/Application/12521505-2723-4ED1-A4B0-2A00509A79DE -cf - Documents" > Documents.tar
+```
+
 Kopia
 ```
 kopia repository create filesystem --path="C:\Users\你的用户名\OneDrive\KopiaBackups"
