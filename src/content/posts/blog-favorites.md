@@ -12,6 +12,7 @@ draft: false
 
 ### 技术
 
+- [iOS Frida 初尝试之分析 Gboard 搜索接口](https://nazuki.moe/ios-frida-gboard-grpc-reverse-engineering/) `(奈月亭)` `(2026-03-17)`
 - [我的 2025 年度自托管服务报告](https://blog.dejavu.moe/posts/my-2025-selfhosted-services-report/) `(Dejavu's Blog)` `(2025-12-17)`
 - [一次无侵入式脚本注入木马排查过程的详细记录](https://wuyudong.com/2025/08/24/3407.html) `(Wu Yudong's Blog)` `(2025-08-24)`
 - [新到手的 Linux 服务器，我这样设置](https://blog.dejavu.moe/posts/new-linux-server-setup-guide/) `(Dejavu's Blog)` `(2025-11-25)`
